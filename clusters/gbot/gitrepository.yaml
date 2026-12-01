@@ -1,0 +1,11 @@
+---
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: gbot
+  namespace: gbot
+spec:
+  interval: 1m0s
+  ref:
+    branch: develop
+  url: https://github.com/vystepanenko/gBot
